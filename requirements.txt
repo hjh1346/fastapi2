@@ -1,3 +1,0 @@
-fastapi
-Jinja2
-uvicorn
